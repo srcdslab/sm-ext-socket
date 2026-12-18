@@ -19,7 +19,7 @@ public Plugin myinfo =
 
 public void OnPluginStart()
 {
-    view_as<Socket>(null).SetOption(DebugMode,1);
+    view_as<Socket>(INVALID_HANDLE).SetOption(DebugMode,1);
     RegAdminCmd("sm_socket_test", CommandTest, ADMFLAG_CONVARS, "test");
 }
 

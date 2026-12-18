@@ -16,7 +16,7 @@ public Plugin myinfo = {
  
 public void OnPluginStart() {
 	// enable socket debugging (only for testing purposes!)
-	view_as<Socket>(null).SetOption(DebugMode, 1);
+	view_as<Socket>(INVALID_HANDLE).SetOption(DebugMode, 1);
 
 
 	// create a new tcp socket
