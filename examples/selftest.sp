@@ -24,7 +24,7 @@ public void OnGameFrame() {
 	if (g_iTest == 0) {
 		g_iTest++;
 
-		view_as<Socket>(null).SetOption(DebugMode, 1);
+		view_as<Socket>(INVALID_HANDLE).SetOption(DebugMode, 1);
 
 		selfTest1();
 	}

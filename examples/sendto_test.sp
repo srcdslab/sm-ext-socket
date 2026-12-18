@@ -17,7 +17,7 @@ public Plugin myinfo = {
 };
  
 public void OnPluginStart() {
-	view_as<Socket>(null).SetOption(DebugMode, 1);
+	view_as<Socket>(INVALID_HANDLE).SetOption(DebugMode, 1);
 	
 	int port = 12346;
 
